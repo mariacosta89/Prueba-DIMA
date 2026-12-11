@@ -85,7 +85,7 @@ Necesitas tener instalado [Node.js](https://nodejs.org) (versión 20 o superior)
 - Diseño pensado primero para móvil, comprobado en anchos de **320, 360 y 390 px** en todas las páginas sin desbordamientos horizontales.
 - Barra fija inferior con **Llamar** y **Pedir cita** en móvil.
 - Imágenes con tamaño reservado, carga diferida y varias resoluciones; sin librerías pesadas (enrutador propio, sin dependencias extra).
-- Botones y campos de tamaño táctil, campos a 16 px (evita el zoom en iPhone) y contraste de color accesible. El naranja de la marca lleva texto marrón oscuro (el blanco sobre ese naranja no cumple accesibilidad).
+- Botones y campos de tamaño táctil, campos a 16 px (evita el zoom en iPhone) y contraste de color accesible. El color de marca es un rojo granate (`#7F1D2D`) con texto blanco, que cumple el contraste recomendado.
 
 ## Publicar en un alojamiento
 
@@ -99,7 +99,7 @@ Necesitas tener instalado [Node.js](https://nodejs.org) (versión 20 o superior)
 
 Cosas que no se han podido hacer o que necesitan decisión del centro:
 
-1. **Logo oficial**: no se pudo descargar al repositorio. Ahora se muestra una versión en SVG con la "A" naranja. Seguir el paso de la tabla de arriba.
+1. **Logo oficial**: no se pudo descargar al repositorio. Ahora se muestra una versión en SVG con la "A" blanca sobre granate. Seguir el paso de la tabla de arriba.
 2. **Subpáginas de la web actual** (unas 25: cada zona del cuerpo, tipos de osteopatía, cada deporte, cólicos del lactante, artículos, curso de oligoterapia…). Están migradas las páginas principales; las subpáginas hay que traerlas y, **mientras tanto, configurar redirecciones 301** desde las direcciones antiguas para no perder posicionamiento en Google.
 3. **Horarios de citas**: se han supuesto de lunes a domingo, de 9:00 a 20:00, en huecos de una hora (las sesiones de 90 min ocupan dos). Confirmar los reales.
 4. **Política de privacidad**: es un texto base. Sustituirlo por el vigente de la web actual (revisado por quien corresponda).

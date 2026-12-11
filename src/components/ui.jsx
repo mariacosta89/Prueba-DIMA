@@ -10,8 +10,8 @@ export function Logo({ light = false }) {
   return (
     <span className={`logo${light ? ' logo--light' : ''}`}>
       <svg className="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-        <rect width="64" height="64" rx="14" fill="#F8971F" />
-        <path d="M32 12 14 52h8l3.6-9h12.8l3.6 9h8L32 12Zm-4.2 24L32 25.6 36.2 36h-8.4Z" fill="#2A1706" />
+        <rect width="64" height="64" rx="14" fill="#7F1D2D" />
+        <path d="M32 12 14 52h8l3.6-9h12.8l3.6 9h8L32 12Zm-4.2 24L32 25.6 36.2 36h-8.4Z" fill="#FFFFFF" />
       </svg>
       <span className="logo__text">
         <strong>Centro Atlas</strong>

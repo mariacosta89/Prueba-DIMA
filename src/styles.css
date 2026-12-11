@@ -1,21 +1,19 @@
 /* ===== Centro Atlas · estilos =====
    Colores y tipografías tomados de osteopatiaatlas.com:
-   naranja #F8971F, terracota #B4623A, texto #334155, Tenor Sans + Roboto.
+   granate #7F1D2D, texto #334155, Tenor Sans + Roboto.
    Se diseña primero para móvil; las reglas @media (min-width) amplían para pantallas grandes. */
 
 :root {
-  --orange: #f8971f;
-  --orange-dark: #e2850f;
-  --terra: #b4623a;
-  --terra-dark: #944e2b; /* enlaces: contraste 6,2 sobre blanco */
-  --brown-ink: #2a1706; /* texto sobre naranja: contraste 7,7 */
+  --brand: #7f1d2d; /* rojo granate: contraste 11 sobre blanco */
+  --brand-dark: #5e1421;
+  --on-brand: #ffffff; /* texto sobre granate */
   --ink: #334155;
   --ink-strong: #1f2937;
-  --cream: #fff6ea;
-  --line: #ecdcc9;
+  --cream: #fbf2f0;
+  --line: #ebd7d4;
   --white: #fff;
   --ok: #1f7a45;
-  --danger: #b42318;
+  --danger: #c0261a;
   --radius: 14px;
   --shadow: 0 6px 24px rgba(51, 36, 20, 0.08);
   --maxw: 1120px;
@@ -81,16 +79,16 @@ p {
 }
 
 a {
-  color: var(--terra-dark);
+  color: var(--brand);
   text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--brown-ink);
+  color: var(--brand-dark);
 }
 
 :focus-visible {
-  outline: 3px solid var(--terra);
+  outline: 3px solid var(--brand);
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -120,7 +118,7 @@ main:focus {
   position: absolute;
   left: 0.5rem;
   top: -4rem;
-  background: var(--brown-ink);
+  background: var(--brand-dark);
   color: var(--white);
   padding: 0.6rem 1rem;
   border-radius: 8px;
@@ -148,20 +146,20 @@ main:focus {
   max-width: 100%;
 }
 .btn--primary {
-  background: var(--orange);
-  color: var(--brown-ink);
+  background: var(--brand);
+  color: var(--on-brand);
 }
 .btn--primary:hover {
-  background: var(--orange-dark);
-  color: var(--brown-ink);
+  background: var(--brand-dark);
+  color: var(--on-brand);
 }
 .btn--ghost {
   background: transparent;
-  border-color: var(--terra);
-  color: var(--terra-dark);
+  border-color: var(--brand);
+  color: var(--brand);
 }
 .btn--ghost:hover {
-  background: var(--terra);
+  background: var(--brand);
   color: var(--white);
 }
 .btn--small {
@@ -230,7 +228,7 @@ main:focus {
   display: none;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
-  color: var(--terra-dark);
+  color: var(--brand);
   text-transform: uppercase;
 }
 .logo--light {
@@ -238,7 +236,13 @@ main:focus {
 }
 .logo--light .logo__text small {
   display: block;
-  color: #ffd9a8;
+  color: #f2c4ca;
+}
+.logo--light .logo__mark rect {
+  fill: var(--white);
+}
+.logo--light .logo__mark path {
+  fill: var(--brand);
 }
 .logo-img {
   max-height: 56px;
@@ -315,7 +319,7 @@ main:focus {
   border-bottom: 1px solid var(--line);
 }
 .nav a[aria-current='page'] {
-  color: var(--terra-dark);
+  color: var(--brand);
   font-weight: 700;
 }
 .nav__cta {
@@ -342,7 +346,7 @@ main:focus {
 
 .kicker {
   margin: 0 0 0.6rem;
-  color: var(--terra-dark);
+  color: var(--brand);
   font-weight: 700;
   font-size: 0.8rem;
   letter-spacing: 0.1em;
@@ -445,7 +449,7 @@ main:focus {
   margin-bottom: 0;
 }
 .card--link:hover {
-  border-color: var(--orange);
+  border-color: var(--brand);
 }
 .card__stretch {
   color: inherit;
@@ -466,7 +470,7 @@ main:focus {
   margin-bottom: 0.8rem;
   border-radius: 50%;
   background: var(--cream);
-  color: var(--terra);
+  color: var(--brand);
 }
 .card--media {
   padding: 0;
@@ -486,7 +490,7 @@ main:focus {
   font-family: var(--font-head);
   font-size: 1.7rem;
   font-weight: 400;
-  color: var(--terra-dark);
+  color: var(--brand);
 }
 .pack__note {
   font-style: italic;
@@ -514,7 +518,7 @@ main:focus {
   top: 0.55em;
   width: 0.5rem;
   height: 0.85rem;
-  border: solid var(--terra);
+  border: solid var(--brand);
   border-width: 0 2px 2px 0;
   transform: translateY(-50%) rotate(40deg);
 }
@@ -536,7 +540,7 @@ main:focus {
 }
 .chips--lg li {
   background: var(--white);
-  border-color: var(--orange);
+  border-color: var(--brand);
   padding: 0.5rem 1.1rem;
   font-size: 1rem;
 }
@@ -571,15 +575,15 @@ main:focus {
   width: 2.2rem;
   height: 2.2rem;
   border-radius: 50%;
-  background: var(--orange);
-  color: var(--brown-ink);
+  background: var(--brand);
+  color: var(--on-brand);
   font-weight: 700;
 }
 
 .zone__num {
   font-family: var(--font-head);
   font-size: 1.8rem;
-  color: var(--orange);
+  color: var(--brand);
   line-height: 1;
 }
 .link-arrow {
@@ -592,7 +596,7 @@ main:focus {
 .price__amount {
   font-family: var(--font-head);
   font-size: 2rem;
-  color: var(--terra-dark);
+  color: var(--brand);
   margin: 0 0 0.1em;
 }
 .price__duration {
@@ -604,7 +608,7 @@ main:focus {
 }
 .notice {
   background: var(--cream);
-  border-left: 4px solid var(--orange);
+  border-left: 4px solid var(--brand);
   border-radius: 8px;
   padding: 0.9rem 1rem;
 }
@@ -631,7 +635,7 @@ main:focus {
   min-width: 0;
 }
 .review__stars {
-  color: var(--orange-dark);
+  color: var(--brand-dark);
   letter-spacing: 0.1em;
   margin-bottom: 0.4rem;
 }
@@ -646,7 +650,7 @@ main:focus {
 
 /* ===== Banda de llamada a la acción ===== */
 .cta-band {
-  background: var(--terra);
+  background: var(--brand);
   color: var(--white);
   padding: 2.5rem 0;
 }
@@ -666,23 +670,31 @@ main:focus {
   flex-wrap: wrap;
   gap: 0.75rem;
 }
+.cta-band .btn--primary {
+  background: var(--white);
+  color: var(--brand);
+}
+.cta-band .btn--primary:hover {
+  background: var(--cream);
+  color: var(--brand-dark);
+}
 .cta-band .btn--ghost {
   border-color: var(--white);
   color: var(--white);
 }
 .cta-band .btn--ghost:hover {
   background: var(--white);
-  color: var(--terra-dark);
+  color: var(--brand);
 }
 
 /* ===== Pie ===== */
 .footer {
-  background: #2a1d14;
+  background: #2b1418;
   color: #eadfd3;
   padding: 2.5rem 0 1rem;
 }
 .footer a {
-  color: #ffd9a8;
+  color: #f2c4ca;
 }
 .footer a:hover {
   color: var(--white);
@@ -803,7 +815,7 @@ main:focus {
   height: 22px;
   flex: none;
   margin-top: 0.15rem;
-  accent-color: var(--terra);
+  accent-color: var(--brand);
 }
 .hint {
   font-size: 0.92rem;
@@ -852,13 +864,13 @@ main:focus {
   background: var(--white);
 }
 .slot--on span {
-  background: var(--orange);
-  border-color: var(--orange-dark);
-  color: var(--brown-ink);
+  background: var(--brand);
+  border-color: var(--brand-dark);
+  color: var(--on-brand);
   font-weight: 700;
 }
 .slot input:focus-visible + span {
-  outline: 3px solid var(--terra);
+  outline: 3px solid var(--brand);
   outline-offset: 2px;
 }
 .slot--disabled span {
@@ -911,8 +923,8 @@ main:focus {
   vertical-align: middle;
 }
 .badge--pendiente {
-  background: #ffe2b8;
-  color: #5c3300;
+  background: #f4d4d9;
+  color: #5e1421;
   margin-left: 0;
 }
 .badge--confirmada {
@@ -920,8 +932,8 @@ main:focus {
   color: #14532d;
 }
 .badge--cancelada {
-  background: #fadbd8;
-  color: #7a1a12;
+  background: #e6e1e0;
+  color: #4a4443;
 }
 
 /* ===== Panel de administración ===== */
@@ -974,7 +986,7 @@ main:focus {
   font-size: 0.9rem;
 }
 .stat--pendiente {
-  border-left-color: var(--orange);
+  border-left-color: var(--brand);
 }
 .stat--confirmada {
   border-left-color: var(--ok);
@@ -998,8 +1010,8 @@ main:focus {
   margin-bottom: -2px;
 }
 .tabs button.on {
-  color: var(--terra-dark);
-  border-bottom-color: var(--orange);
+  color: var(--brand);
+  border-bottom-color: var(--brand);
   font-weight: 700;
 }
 .pill {
@@ -1033,12 +1045,13 @@ main:focus {
   cursor: pointer;
 }
 .filters button.on {
-  background: var(--orange);
-  border-color: var(--orange-dark);
-  color: var(--brown-ink);
+  background: var(--brand);
+  border-color: var(--brand-dark);
+  color: var(--on-brand);
 }
 .filters button.on .pill {
-  background: var(--brown-ink);
+  background: var(--white);
+  color: var(--brand);
 }
 .appts {
   list-style: none;
@@ -1058,17 +1071,17 @@ main:focus {
   min-width: 0;
 }
 .appt--pendiente {
-  border-left-color: var(--orange);
+  border-left-color: var(--brand);
 }
 .appt--confirmada {
   border-left-color: var(--ok);
 }
 .appt--cancelada {
-  border-left-color: var(--danger);
+  border-left-color: #9b9392;
   opacity: 0.8;
 }
 .appt--unread {
-  border-left-color: var(--terra);
+  border-left-color: var(--brand);
 }
 .appt__main p {
   margin: 0 0 0.3rem;
@@ -1079,7 +1092,7 @@ main:focus {
   font-size: 1.05rem;
 }
 .appt__service {
-  color: var(--terra-dark);
+  color: var(--brand);
   font-weight: 500;
 }
 .appt__notes {
